@@ -1,6 +1,6 @@
 # 230V-Capacitive-LED-Driver
 A transformerless 0.5W LED driver project using a capacitive dropper topology.
-# 230V AC Capacitive Dropper LED Engine
+
 
 ## Project Overview
 This is a Transformerless Power Supply (TPS) design using a capacitive dropper topology, optimized for a balance between extreme component longevity and a compact footprint.
